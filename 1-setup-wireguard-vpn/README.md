@@ -69,3 +69,4 @@ PersistentKeepalive = 25
 
 ### 4. Verification & Lab Closure
 Verified active encrypted WireGuard handshake (`10.10.10.10` <-> `10.10.10.1`) and confirmed bidirectional connectivity over the VPN tunnel.
+ 
