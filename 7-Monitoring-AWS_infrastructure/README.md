@@ -17,15 +17,15 @@ This repository documents the configuration steps for ingesting AWS CloudTrail l
 1. Open **CloudTrail** in the AWS Console and create a new trail (`aws-events`).
 2. Select **Create new S3 bucket** to store the logs (e.g., `aws-cloudtrail-logs-<ACCOUNT_ID>-fd789f35`). Keep **Log file validation** enabled.
 
-   ![CloudTrail Setup](./1-step.png)
+   ![CloudTrail Setup](./images/1-step.png)
 
 3. Under log events, select **Management events** and make sure both **Read** and **Write** API activities are checked.
 
-   ![Log Events](./2-step.png)
+   ![Log Events](./images/2-step.png)
 
 4. Review the settings and click **Create trail**.
 
-   ![Review Trail](./3-step.png)
+   ![Review Trail](./images/3-step.png)
 
 ---
 
@@ -33,31 +33,31 @@ This repository documents the configuration steps for ingesting AWS CloudTrail l
 
 1. Go to **IAM** -> **Users** -> **Create user**. Name it `wazuh-user` and leave console access unchecked.
 
-   ![Create IAM User](./4-step.png)
+   ![Create IAM User](./images/4-step.png)
 
 2. Choose **Attach policies directly** and assign `AmazonS3ReadOnlyAccess`.
 
-   ![Attach Policy](./5-step.png)
+   ![Attach Policy](./images/5-step.png)
 
 3. Review the permissions and create the user.
 
-   ![Confirm User](./6-step.png)
+   ![Confirm User](./images/6-step.png)
 
 4. Open the newly created `wazuh-user` profile.
 
-   ![Select User](./7-step-go-to-user.png)
+   ![Select User](./images/7-step-go-to-user.png)
 
 5. Navigate to **Security credentials** and click **Create access key**.
 
-   ![Security Credentials](./8-creat-Access%20keys.png)
+   ![Security Credentials](./images/8-creat-Access%20keys.png)
 
 6. Select **Third-party service**, confirm the notice, and proceed.
 
-   ![Use Case](./9-step.png)
+   ![Use Case](./images/9-step.png)
 
 7. Save the **Access key** and **Secret access key** for the Wazuh server configuration.
 
-   ![Access Keys](./10-step.png)
+   ![Access Keys](./images/10-step.png)
 
 ---
 
@@ -78,7 +78,7 @@ aws_access_key_id = YOUR_ACCESS_KEY
 aws_secret_access_key = YOUR_SECRET_KEY
 ```
 
-![Wazuh Server Terminal](./11-got-to%20wazuh-server.png)
+![Wazuh Server Terminal](./images/11-got-to%20wazuh-server.png)
 
 2. Edit `/var/ossec/etc/ossec.conf` and append the `aws-s3` module block before the closing `</ossec_config>` tag:
 
@@ -116,7 +116,7 @@ wazuh-modulesd:aws-s3: INFO: Executing Bucket Analysis: (Bucket: aws-cloudtrail-
 wazuh-modulesd:aws-s3: INFO: Fetching logs finished.
 ```
 
-![Edit ossec.conf](./12-open-ossec.conf.png)
+![Edit ossec.conf](./images/12-open-ossec.conf.png)
 
 ---
 
@@ -125,11 +125,11 @@ wazuh-modulesd:aws-s3: INFO: Fetching logs finished.
 1. Trigger test events in AWS (e.g., creating a test IAM user, attaching a policy, and deleting the user).
 2. Open the Wazuh Dashboard and navigate to **Cloud Security** -> **Amazon Web Services** to check incoming CloudTrail metrics.
 
-   ![Wazuh AWS Overview](./13-go-to%20dashboard-wazuh.png)
+   ![Wazuh AWS Overview](./images/13-go-to%20dashboard-wazuh.png)
 
 3. Switch to the **Events** tab to inspect the parsed logs (`Rule ID: 80202`) such as `CreateUser`, `CreateAccessKey`, and `DeleteUser`.
 
-   ![CloudTrail Events](./14-inspect-in-events.png)
+   ![CloudTrail Events](./images/14-inspect-in-events.png)
 
 ---
 
