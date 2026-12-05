@@ -1,10 +1,10 @@
 #  Detecting Unauthorized Processes (Netcat)
 
 ## Overview
-Configure **Wazuh Command Monitoring** on Ubuntu 22.04 to periodically scan running processes and alert when an unauthorized **Netcat** listener (`nc -l`) is detected.
+Configure **Wazuh Command Monitoring** on Ubuntu 22.04 to periodically scan running processes and alert when an unauthorized **Netcat** listener (`nc -l`) is detected..
 
 ---
-
+.
 ## Step 1: Ubuntu Endpoint Configuration
 Add process monitoring to `/var/ossec/etc/ossec.conf`:
 ```xml
