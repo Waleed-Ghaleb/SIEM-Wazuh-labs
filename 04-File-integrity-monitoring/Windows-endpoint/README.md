@@ -1,6 +1,6 @@
 # Wazuh File Integrity Monitoring (FIM) - Windows Endpoint
 
-Monitoring file changes in `C:\Users\boss.AzureAD\Downloads` on Windows 10 (`agent.id: 014`) in real-time using Wazuh FIM.
+Monitoring file changes in `C:\Users\boss.AzureAD\Downloads` on Windows 10 (`agent.id: 014`) in real-time using Wazuh FIM..
 
 ## 1. Open Agent Configuration
 Open the Wazuh Agent GUI (`win32ui.exe`), click **View > View Config** (or edit `C:\Program Files (x86)\ossec-agent\ossec.conf` as Administrator):
