@@ -1,6 +1,6 @@
 # AWS CloudTrail Integration with Wazuh SIEM
 
-This repository documents the configuration steps for ingesting AWS CloudTrail logs into Wazuh via an S3 bucket to monitor IAM and management events.
+This repository documents the configuration steps for ingesting AWS CloudTrail logs into Wazuh via an S3 bucket to monitor IAM and management events..
 
 ## Environment Details
 * **Cloud Provider:** AWS (`eu-north-1`)
