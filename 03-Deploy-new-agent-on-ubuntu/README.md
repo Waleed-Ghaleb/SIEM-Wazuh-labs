@@ -2,7 +2,7 @@
 
 **Ubuntu 22.04 LTS** to a **Wazuh Manager** for security monitoring.
 
-## 🛠️ Lab Environment
+## 🛠️03 Lab Environment
 * **SIEM/XDR:** Wazuh `v4.14.6`
 * **Endpoint OS:** Ubuntu 22.04.5 LTS (`amd64`) on VMware Workstation
 * **Agent Name / Group:** `ubuntu-vm` / `vmware`
