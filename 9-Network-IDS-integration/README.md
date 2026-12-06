@@ -1,4 +1,4 @@
-# Network IDS Integration (Suricata + Wazuh)
+# Network IDS Integration (Suricata + Wazuh.)
 
 Integrate Suricata on Ubuntu 22.04 with Wazuh to detect Nmap port scans from Kali Linux (`192.168.200.57`).
 
