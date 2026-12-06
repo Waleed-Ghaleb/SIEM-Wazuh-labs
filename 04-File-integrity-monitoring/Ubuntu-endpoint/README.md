@@ -1,8 +1,8 @@
 # Wazuh File Integrity Monitoring (FIM) - Ubuntu Endpoint
 
-Monitoring file changes in `/home/waleed/Downloads` on Ubuntu 22.04 (`agent.id: 015`) using Wazuh FIM and `auditd` (Who-Data).
+Monitoring file changes in `/home/waleed/Downloads` on Ubuntu 22.04 (`agent.id: 015`) using Wazuh FIM and `auditd` (Who-Data)
 
-## 1. Install `auditd`
+## 1. Install `auditding`
 ```bash
 sudo apt update && sudo apt install -y auditd
 sudo systemctl enable --now auditd
