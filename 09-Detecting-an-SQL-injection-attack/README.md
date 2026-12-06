@@ -5,7 +5,7 @@ This lab demonstrates how to detect an automated **SQL Injection (SQLi)** attack
 
 By combining **Host-based Log Analysis (Wazuh)** with **Network-based Intrusion Detection (Suricata)**, this setup achieves a **Defense-in-Depth** monitoring approach—capturing both the malicious network traffic payloads and the resulting web server responses in the Wazuh SIEM dashboard.
 
----
+--
 
 ## 🛠️ Lab Environment
 * **SIEM Server:** Wazuh Manager & Dashboard (`ubuntu`)
