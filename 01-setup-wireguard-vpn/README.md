@@ -4,7 +4,7 @@ Hands-on SIEM & Blue Team labs covering **Wazuh** deployment, log analysis, thre
 
 ---
 
-## 📂 Lab 01: Setup WireGuard VPN Tunnel
+## 📂 Lab 01: Setup WireGuard VPN   tunnel
 
 ### 1. Lab Overview
 * **Objective:** Establish an encrypted WireGuard VPN tunnel between a local Windows 10 VM and a cloud-hosted Ubuntu server.
