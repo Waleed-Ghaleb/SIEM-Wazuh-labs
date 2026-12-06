@@ -3,7 +3,7 @@
 Simulating an SSH brute-force attack from Kali Linux (`192.168.200.57`) against an Ubuntu 22.04 endpoint (`192.168.200.58` | `agent.id: 015`) and detecting it in Wazuh.
 
 ## 1. Configure SSH on Ubuntu Endpoint
-Install OpenSSH server, enable password authentication, and verify that the SSH service is running on port `22`:
+Install OpenSSH server, enable password authentication, and verify that the SSH service is running on port `22`::
 ```bash
 sudo apt update && sudo apt install -y openssh-server
 echo "PasswordAuthentication yes" | sudo tee /etc/ssh/sshd_config.d/00-poc-password-auth.conf
