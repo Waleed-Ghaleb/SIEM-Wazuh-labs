@@ -1,6 +1,6 @@
 # RDP Brute-Force Detection (Windows 10)
 
-Testing Wazuh's ability to detect an RDP brute-force attack coming from Kali Linux against my Windows 10 lab machine (`agent.id: 014`).
+Testing Wazuh s ability to detect an RDP brute-force attack coming from Kali Linux against my Windows 10 lab machine (`agent.id: 014`).
 
 ## 1. Check Open Ports
 First, I scanned the Windows machine (`192.168.100.46`) to make sure port `3389` (RDP) is open and reachable:
