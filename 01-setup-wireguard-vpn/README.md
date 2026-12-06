@@ -1,6 +1,6 @@
 # 🛡️ SIEM-Wazuh-labs
 
-Hands-on SIEM & Blue Team labs covering **Wazuh** deployment, log analysis, threat detection, and secure network tunneling.
+Hands-on SIEM & Blue Team labs covering **Wazuh** deployment, log analysis, threat detection, and secure network tunneling
 
 ---
 
