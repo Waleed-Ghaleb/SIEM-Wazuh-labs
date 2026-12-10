@@ -7,7 +7,7 @@ By integrating the **AlienVault IP Reputation** database into Wazuh and configur
 
 ---
 
-## 🛠️ Lab Environment
+## 🛠️ Lab Environments
 * **SIEM Server:** Wazuh Manager & Dashboard (`ubuntu`)
 * **Target / Victim Endpoint:** Ubuntu 22.04 LTS (`ubuntu-vm` - `192.168.200.58`) running Apache2 and Wazuh Agent
 * **Attacker Machine:** Kali Linux (`kali-Attacker-2026` - `192.168.200.57`)
